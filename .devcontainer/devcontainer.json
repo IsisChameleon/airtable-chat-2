@@ -15,7 +15,7 @@
     "ghcr.io/devcontainers/features/aws-cli:1": {},
 		"ghcr.io/devcontainers-contrib/features/aws-cdk:2": {},
     "ghcr.io/tomharvey/devcontainer-features/aws-sso-util:1": {},
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:3": {}
   },
   "customizations": {
     "codespaces": {
